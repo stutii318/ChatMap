@@ -59,9 +59,38 @@ WhatsApp exported chat files (.txt) in the following formats:
 ## Project Structure
 
 ```
-chat_ana/
-├── chat.py           # Original CLI analyzer
-├── chat_app.py       # Streamlit web application (ChatMap)
-├── _chat.txt         # Sample chat export
-└── whatsapp_analysis_output/  # Generated reports
+ChatMap/
+├── chat_app.py       # Main Streamlit web application
+├── README.md         # This file
+└── requirements.txt  # Python dependencies
 ```
+
+## Quick Start
+
+1. **Clone or download this repository**
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/chatmap.git
+   cd chatmap
+   ```
+
+2. **Install dependencies**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Run the application**
+   ```bash
+   python -m streamlit run chat_app.py
+   ```
+
+4. **Upload your WhatsApp chat**
+   - Go to http://localhost:8501
+   - Export your WhatsApp chat as `.txt`
+   - Upload the file in the app
+   - Explore your conversation insights!
+
+## How to Export WhatsApp Chats
+
+- **Android**: Chat > Options > More > Export chat (without media)
+- **iOS**: Chat > More > Export Chat (without media)
+- Save the `.txt` file and upload to ChatMap
